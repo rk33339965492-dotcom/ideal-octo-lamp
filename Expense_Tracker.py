@@ -1,10 +1,10 @@
 expensesList=[]
-print("WElcome to Expense Tracker :")
+print("Welcome to Expense Tracker :")
 while True:
     print("1.Add Expense ")
     print("2. View all  Expense ")
-    print("viwe total amoount ")
-    choice=int(input("please enter your choice "))
+    print("Viwe total amoount ")
+    choice=int(input("Please enter your choice "))
     #ADD Expense
     if (choice == 1):
         date =input("kis date par kharcha kiya tha:")
