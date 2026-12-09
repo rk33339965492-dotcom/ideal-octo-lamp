@@ -1,4 +1,4 @@
-himport  datetime
+import  datetime
 import  time
 name=input("swagat hai , Please enter your name")
 presentHour=datetime.datetime.now().hour
@@ -15,13 +15,13 @@ print("namste!welcome to your chatbot ")
 print("you can ask me basic question and type 'bye' to exit from the bot  ")
 #chatbot memory creation 
 responeses={
-    "hello":"Hi ,welcome How can I help you",
-    "How are you":" I am fine .thank you",
-    "motivate me":"keep going .Every bug of your project makes better deveploer",
+    "hello":"Hi ,Welcome How can I help you",
+    "How are you":" I am fine. thank you",
+    "motivate me":"keep going. Every bug of your project makes better deveploer",
     "happy":"Great to hear that ",
     "who are you":"I am smart Ai chatbot",
-    "funtion":" A funtion is a block of code in python ",
-    "pyhton":"pyhton is hihg level programmingt like java"
+    "funcation":" A funcation is a block of code in python ",
+    "python":"python is hihg level programmingt like java"
 }
 def getresponesesOfBot(uers_question):
     user_question=uers_question.lower()
